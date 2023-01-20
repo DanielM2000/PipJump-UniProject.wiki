@@ -1,1 +1,1 @@
-# This is our screenshots for our game
+# This page shows our development from beginning to end.
