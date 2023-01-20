@@ -1,2 +1,2 @@
-# Welcome the Wiki for our game PIP JUMP!
+# Welcome to the Wiki for our game PIP JUMP!
 
