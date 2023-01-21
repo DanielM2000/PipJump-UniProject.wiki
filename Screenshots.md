@@ -9,3 +9,11 @@ The pictures bellow show the coding that makes up the movement system with a jum
 ![Movement code 1](https://user-images.githubusercontent.com/114746553/213785086-68d4feea-bdae-477c-bd81-432e7c16d103.png)
 
 ![Movement code 2](https://user-images.githubusercontent.com/114746553/213785096-823d7340-7543-4f4d-826e-04a454a14e10.png)
+
+The image bellow shows the new camera system with simple code.
+
+![Camera and sprite 1](https://user-images.githubusercontent.com/114746553/213867957-6f6619a0-8133-4416-96ea-c483ba72ae3d.png)
+
+![Camera code](https://user-images.githubusercontent.com/114746553/213867965-092ff5fb-842b-403c-9760-dbc90e5c9f6f.png)
+
+
