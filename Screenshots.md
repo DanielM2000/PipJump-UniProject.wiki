@@ -11,10 +11,16 @@ The code also checks to see how many jumps the player can do and every time they
 
 ![Movement code 2](https://user-images.githubusercontent.com/114746553/213785096-823d7340-7543-4f4d-826e-04a454a14e10.png)
 
-The image bellow shows the new camera system with simple code and a new sprite.
+The images bellow shows the new camera system with simple code and a new sprite.
 
 ![Camera and sprite 1](https://user-images.githubusercontent.com/114746553/213867957-6f6619a0-8133-4416-96ea-c483ba72ae3d.png)
 
 ![Camera code](https://user-images.githubusercontent.com/114746553/213867965-092ff5fb-842b-403c-9760-dbc90e5c9f6f.png)
 
+The next few images show the development of the animation system. We used the Animator screen to transition from different animation.
 
+![Animating sprite 1](https://user-images.githubusercontent.com/114746553/213940298-74ea8bdf-bbfe-4a3c-b868-4bacfded9cfb.png)
+
+![Animating sprite 2](https://user-images.githubusercontent.com/114746553/213940305-fdfc3783-0ff3-479f-9103-b03682c76a2e.png)
+
+![Animating sprite 3](https://user-images.githubusercontent.com/114746553/213940309-a5fb38a9-4504-4f36-af58-45ed44743b9a.png)
