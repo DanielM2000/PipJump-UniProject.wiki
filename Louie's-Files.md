@@ -6,11 +6,14 @@ The system he added was a respawn system that allows the player to respawn after
 He also added a system so that the player can pickup items.
 
  // defaults the score to zero
-    private int score = 0;
+    
+private int score = 0;
 
     //Used to dectect the FallDetector
-    private Vector3 RespawnPoint;
-    public GameObject FallDetector;
+    
+private Vector3 RespawnPoint;
+    
+public GameObject FallDetector;
 
 // If the player collides with the fall detector they will respawn either in the previous position or at the last checkpoint.
     private void OnTriggerEnter2D(Collider2D collision)
