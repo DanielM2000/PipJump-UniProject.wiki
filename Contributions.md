@@ -14,4 +14,4 @@ Louie - item pickups.
 
 Louie - checkpoint & Respawn System.
 
-Daniel - Health * score system.
+Daniel - Health & score system.
