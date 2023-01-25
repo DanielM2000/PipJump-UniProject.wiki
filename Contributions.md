@@ -5,3 +5,7 @@ Daniel & Louie - Movement & Collision system.
 Daniel - Camera system.
 
 Daniel- Sprites and animations.
+
+Louie - item pickups. 
+
+Louie - checkpoint & Respawn System.
