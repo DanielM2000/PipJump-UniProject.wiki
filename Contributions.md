@@ -13,3 +13,5 @@ Daniel- Sprites and animations.
 Louie - item pickups. 
 
 Louie - checkpoint & Respawn System.
+
+Daniel - Health * score system.
