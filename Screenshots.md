@@ -24,3 +24,9 @@ The next few images show the development of the animation system. We used the An
 ![Animating sprite 2](https://user-images.githubusercontent.com/114746553/213940305-fdfc3783-0ff3-479f-9103-b03682c76a2e.png)
 
 ![Animating sprite 3](https://user-images.githubusercontent.com/114746553/213940309-a5fb38a9-4504-4f36-af58-45ed44743b9a.png)
+
+The next few images show the coding for the checkpoint and pickup system. This code allows the player to respawn at checkpoints and also pick up items around the map.
+
+![score and checkpoint system](https://user-images.githubusercontent.com/114746553/214579783-df1080fe-a85d-4f7b-a2fc-0a9addd41672.png)
+
+![score and checkpoint system 2](https://user-images.githubusercontent.com/114746553/214580058-871b49b2-f842-435e-9902-ef61da026f03.png)
