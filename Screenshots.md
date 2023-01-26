@@ -71,5 +71,8 @@ We added a door system that works when the player gets a key and goes close to a
 
 ![Key system8](https://user-images.githubusercontent.com/114746553/214920723-96592203-aea8-4390-9437-e2e0976c9c8d.png)
 
+The images bellow show the coding that we used to implement the Wall jumping mechanic
 
+![wall jump1](https://user-images.githubusercontent.com/114746553/214925741-c169c21d-a0e1-4bc7-86f3-ecf555f9e6b6.png)
 
+![wall jump2](https://user-images.githubusercontent.com/114746553/214925755-89c3e900-1eb9-49e3-993c-9bbf5e84ebf6.png)
