@@ -67,6 +67,8 @@ We added a door system that works when the player gets a key and goes close to a
 
 ![Key system7](https://user-images.githubusercontent.com/114746553/214920713-27179aa3-4a58-4d9f-96da-0b23e68e4ffa.png)
 
+![Inventory](https://user-images.githubusercontent.com/114746553/214920869-1eb5f603-f582-408f-9689-0990dd84516f.png)
+
 ![Key system8](https://user-images.githubusercontent.com/114746553/214920723-96592203-aea8-4390-9437-e2e0976c9c8d.png)
 
 
