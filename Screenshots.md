@@ -33,8 +33,16 @@ The next few images show the coding for the checkpoint and pickup system. This c
 
 In the images bellow we have created a health and score systems with UI so the player can see how much health they have left and also how much score they have.
 
+![health and score 2](https://user-images.githubusercontent.com/114746553/214912606-7c0953aa-8443-42c4-8ea5-726129723037.png)
+
+![health and score 1](https://user-images.githubusercontent.com/114746553/214912634-f3369d36-e77c-422e-aa8a-41cfae4f4b8f.png)
+
+![health and score 3](https://user-images.githubusercontent.com/114746553/214912657-448ea981-4c7c-4461-9896-060dec3c6489.png)
+
+![health and score 4](https://user-images.githubusercontent.com/114746553/214912675-05cd74b3-8736-4c6a-94cc-4ff46c6a6455.png)
+
+![health and score 5](https://user-images.githubusercontent.com/114746553/214912691-3b64e518-19df-4e61-8020-45b2700b3ecd.png)
 
 
-![health and score 3](https://user-images.githubusercontent.com/114746553/214912034-c7a63c41-9563-4786-aa3f-0db4b3cc67bf.png)
 
 
