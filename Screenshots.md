@@ -51,4 +51,23 @@ We then added spikes and health pickups so the player can take damage and then g
 
 ![Spike code](https://user-images.githubusercontent.com/114746553/214913622-2ce1b4f0-1867-4a2e-8bb9-39531b0a3096.png)
 
+We added a door system that works when the player gets a key and goes close to a switch it opens the door. We also added an inventory system that allows for the player to store the keys. The images bellow show the results and the coding that we used.
+
+![Key system1](https://user-images.githubusercontent.com/114746553/214920532-3a97d59d-bc9b-4129-9631-80498650b1cf.png)
+
+![Key system2](https://user-images.githubusercontent.com/114746553/214920568-4ca5603e-504e-44b7-8b05-44c3d164f387.png)
+
+![Key system3](https://user-images.githubusercontent.com/114746553/214920597-eb247947-d68a-44aa-ae17-32004d45b53d.png)
+
+![Key system4](https://user-images.githubusercontent.com/114746553/214920616-3737ad56-1d6f-4033-9f63-3dc94eb4d650.png)
+
+![Key system5](https://user-images.githubusercontent.com/114746553/214920683-fb1465df-4c08-44a3-9f1a-f976a863f867.png)
+
+![Key system6](https://user-images.githubusercontent.com/114746553/214920651-6a0f4900-8990-4c24-b8cc-8c9c6c9eb48d.png)
+
+![Key system7](https://user-images.githubusercontent.com/114746553/214920713-27179aa3-4a58-4d9f-96da-0b23e68e4ffa.png)
+
+![Key system8](https://user-images.githubusercontent.com/114746553/214920723-96592203-aea8-4390-9437-e2e0976c9c8d.png)
+
+
 
