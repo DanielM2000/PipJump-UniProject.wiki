@@ -15,3 +15,7 @@ Louie - item pickups.
 Louie - checkpoint & Respawn System.
 
 Daniel - Health & score system.
+
+Daniel - Keys, door & Inventory System.
+
+Daniel - Wall Jumping. 
