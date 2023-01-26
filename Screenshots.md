@@ -78,6 +78,7 @@ The images bellow show the coding that we used to implement the Wall jumping mec
 ![wall jump2](https://user-images.githubusercontent.com/114746553/214925755-89c3e900-1eb9-49e3-993c-9bbf5e84ebf6.png)
 
 The images bellow show the main menu and the coding that we used to make it.
+The main menu was created using buttons, code and built in functions to make transitions between menu and game.
 
 ![Main Menu2](https://user-images.githubusercontent.com/114746553/214949555-48feca84-1f46-4f6a-88d5-48267bb9c848.png)
 
