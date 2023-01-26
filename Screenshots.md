@@ -43,6 +43,12 @@ In the images bellow we have created a health and score systems with UI so the p
 
 ![health and score 5](https://user-images.githubusercontent.com/114746553/214912691-3b64e518-19df-4e61-8020-45b2700b3ecd.png)
 
+We then added spikes and health pickups so the player can take damage and then gain health, this is shown in the images bellow.
 
+![Health and death](https://user-images.githubusercontent.com/114746553/214913592-b2484637-20f1-4f15-bd66-fe872a84162b.png)
+
+![Health Pickup](https://user-images.githubusercontent.com/114746553/214913608-36a2e10a-b511-4d0d-8bd8-ed66c20441a7.png)
+
+![Spike code](https://user-images.githubusercontent.com/114746553/214913622-2ce1b4f0-1867-4a2e-8bb9-39531b0a3096.png)
 
 
