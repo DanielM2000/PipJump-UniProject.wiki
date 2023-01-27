@@ -1,9 +1,11 @@
 This page is for our testing videos.
 
+The Video bellow shows us testing the physics function that is built into unity. We used Box colliders and Rigidbodies to make the character collide with the boxes.
 
 https://user-images.githubusercontent.com/114746553/215098950-d73fc9e7-e4b3-4b5f-96af-52f266311f65.mp4
 
-
+The next video shows the risks of using physics on boxes.
+They can sometimes get stuck randomly.
 https://user-images.githubusercontent.com/114746553/215099542-b2dad655-69fb-4a79-b67e-26f527aeb1c0.mp4
 
 
