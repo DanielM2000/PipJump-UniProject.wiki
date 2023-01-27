@@ -15,6 +15,7 @@ When the Player picks up a piece of cheese their score will go up depending on t
 https://user-images.githubusercontent.com/114746553/215099640-65807bc5-6481-42c0-acb0-4d1ce1ef9f76.mp4
 
 This video shows the respawn system in action. When the Players health is 0 the players does a death animation and is then respawned at their last checkpoint.
+
 https://user-images.githubusercontent.com/114746553/215099558-86e2d3a2-cf17-4f50-8bee-fe4b13213d18.mp4
 
 In this last video we tested the Inventory system.
